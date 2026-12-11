@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quản lý nguyên vật liệu nhà hàng: bỏ file riêng, dùng sổ chung | Khuất Anh Dũng</title>
+<meta name="description" content="Quản lý nguyên vật liệu nhà hàng ở quán nhỏ: vì sao tôi bỏ file riêng của từng người, chuyển sang một sổ nhập hàng dùng chung có khoá ô — và 4 điều rút ra.">
+<meta name="keywords" content="quản lý nguyên vật liệu nhà hàng, file excel quản lý nguyên vật liệu nhà hàng, file quản lý nhập hàng, file excel quản lý xuất nhập hàng, quản lý xuất nhập tồn">
+<meta property="og:title" content="Quản lý nguyên vật liệu nhà hàng: bỏ file riêng, dùng sổ chung">
+<meta property="og:description" content="Quản lý nguyên vật liệu nhà hàng ở quán nhỏ: vì sao tôi bỏ file riêng của từng người, chuyển sang một sổ nhập hàng dùng chung có khoá ô — và 4 điều rút ra.">
+<meta property="og:image" content="https://khuatanhdung.com/media/35-uraa-quay-thu-ngan.jpg">
+<link rel="canonical" href="https://khuatanhdung.com/blog/quan-ly-nguyen-vat-lieu-nha-hang-bo-file-rieng-dung-so-chung.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Quản lý nguyên vật liệu nhà hàng: bỏ file riêng, dùng sổ chung",
+  "description": "Quản lý nguyên vật liệu nhà hàng ở quán nhỏ: vì sao tôi bỏ file riêng của từng người, chuyển sang một sổ nhập hàng dùng chung có khoá ô — và 4 điều rút ra.",
+  "image": "https://khuatanhdung.com/media/35-uraa-quay-thu-ngan.jpg",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "keywords": "quản lý nguyên vật liệu nhà hàng, file excel quản lý nguyên vật liệu nhà hàng, file quản lý nhập hàng, file excel quản lý xuất nhập hàng, quản lý xuất nhập tồn",
+  "articleSection": "URAA",
+  "author": {"@type": "Person", "name": "Khuất Anh Dũng", "url": "https://khuatanhdung.com/"},
+  "publisher": {"@type": "Person", "name": "Khuất Anh Dũng"},
+  "mainEntityOfPage": "https://khuatanhdung.com/blog/quan-ly-nguyen-vat-lieu-nha-hang-bo-file-rieng-dung-so-chung.html"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FAFCFF; --moss:#0A4D8C; --moss-tint:#E3EEF9;
+    --terracotta:#EB5E28; --terracotta-tint:#FDE4D8;
+    --ink:#16283B; --warm-gray:#6C7C8C; --line:rgba(22,40,59,0.12);
+    --radius-card:16px;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--cream); color:var(--ink); font-family:'Be Vietnam Pro', system-ui, sans-serif; font-size:17px; line-height:1.75; -webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Fraunces', serif; font-weight:600; line-height:1.15; letter-spacing:-0.01em; color:var(--moss);}
+  a{color:inherit;}
+  .container{max-width:720px; margin:0 auto; padding:0 20px;}
+  header.site-nav{position:sticky; top:0; z-index:50; background:rgba(250,252,255,0.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line);}
+  .nav-inner{max-width:1120px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; justify-content:space-between;}
+  .logo{display:flex; align-items:center; gap:10px; font-family:'Fraunces', serif; font-weight:600; font-size:18px; text-decoration:none;}
+  .logo-mark{width:38px; height:38px; border-radius:50%; background:var(--moss); color:var(--cream); display:flex; align-items:center; justify-content:center; font-family:'JetBrains Mono', monospace; font-size:13px;}
+  .nav-back{font-size:14.5px; font-weight:600; text-decoration:none; color:var(--moss);}
+  .eyebrow{font-family:'JetBrains Mono', monospace; font-size:12.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--warm-gray);}
+  article{padding:56px 0 40px;}
+  article h1{font-size:clamp(29px,5vw,42px); margin:14px 0 18px;}
+  .lede{font-size:19px; color:var(--warm-gray); margin:0 0 28px;}
+  .cover{width:100%; border-radius:var(--radius-card); aspect-ratio:16/10; object-fit:cover; margin:8px 0 10px;}
+  .cover-caption{font-size:13.5px; color:var(--warm-gray); margin:0 0 30px; text-align:center;}
+  article h2{font-size:24px; margin:40px 0 12px;}
+  article p{margin:0 0 20px;}
+  article strong{color:var(--moss);}
+  article ul, article ol{margin:0 0 20px; padding-left:24px;}
+  article li{margin-bottom:10px;}
+  article a.inline{color:var(--moss); font-weight:600; text-decoration:underline; text-decoration-color:rgba(10,77,140,0.35); text-underline-offset:3px;}
+  blockquote{margin:32px 0; padding-left:18px; border-left:3px solid var(--terracotta); font-family:'Fraunces', serif; font-style:italic; font-size:20px; color:var(--moss);}
+  table.data{width:100%; border-collapse:collapse; margin:24px 0 28px; font-size:15px;}
+  table.data th, table.data td{padding:10px 12px; border-bottom:1px solid var(--line); text-align:left;}
+  table.data th{font-family:'JetBrains Mono', monospace; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:var(--warm-gray); font-weight:500;}
+  .disclaimer{font-size:13.5px; color:var(--warm-gray); font-style:italic;}
+  .philosophy{text-align:center; font-family:'Fraunces', serif; font-size:19px; color:var(--moss); font-weight:600; margin:36px 0 0;}
+  .cta-box{margin:28px 0 0; background:var(--moss); color:var(--cream); border-radius:22px; padding:30px 28px;}
+  .cta-box h3{color:var(--cream); font-size:21px; margin:0 0 8px;}
+  .cta-box p{color:rgba(250,246,238,0.8); margin:0 0 18px; font-size:15.5px;}
+  .btn{display:inline-flex; align-items:center; gap:8px; padding:13px 24px; border-radius:999px; font-weight:700; font-size:15px; text-decoration:none; background:var(--terracotta); color:var(--cream);}
+  footer{border-top:1px solid var(--line); margin-top:64px; padding:26px 0 40px; font-size:13.5px; color:var(--warm-gray);}
+  footer a{margin-right:16px; text-decoration:none;}
+  .post-figure{margin:28px 0;} .post-figure img{width:100%;height:auto;border-radius:12px;display:block;} .post-figure figcaption{font-size:13.5px;color:var(--warm-gray);margin-top:8px;text-align:center;} .nguon-tham-khao{margin-top:36px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;font-size:14.5px;} .nguon-tham-khao h2{font-size:17px;margin:0 0 10px;} .nguon-tham-khao ol{margin:0;padding-left:20px;} .nguon-tham-khao li{margin:6px 0;} .hashtags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;} .hashtags span{font-size:13.5px;color:var(--moss);background:var(--moss-tint);padding:4px 10px;border-radius:999px;}
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="logo" href="../"><span class="logo-mark">KAD</span>Khuất Anh Dũng</a>
+    <a class="nav-back" href="./">← Tất cả bài viết</a>
+  </div>
+</header>
+
+<article>
+  <div class="container">
+    <span class="eyebrow">DŨNG URAA · 12/12/2026</span>
+    <h1>Quản lý nguyên vật liệu nhà hàng: vì sao tôi bỏ file riêng của từng người, chuyển sang một sổ dùng chung</h1>
+    <p class="lede">Ở quán bia hơi DŨNG URAA, chuyện nhập hàng từng nằm rải rác: phiếu giao hàng kẹp ở quầy, tin nhắn đặt hàng trong điện thoại, mỗi người giữ một file ghi theo kiểu của mình. Cuối tháng muốn biết một mặt hàng đã nhập bao nhiêu, còn nợ ai bao nhiêu, là phải đi gom. Hai tuần nay tôi thử làm khác: <strong>quản lý nguyên vật liệu nhà hàng bằng một cuốn sổ duy nhất, dùng chung trên mạng, có khoá ô.</strong> Đây là những gì tôi rút ra — khi mọi thứ vẫn đang chạy thử.</p>
+
+    <img class="cover" src="../media/35-uraa-quay-thu-ngan.jpg" alt="Quản lý nguyên vật liệu nhà hàng — quầy thu ngân quán bia hơi DŨNG URAA, nơi hàng nhập được ghi vào sổ" width="1400" height="1050">
+    <p class="cover-caption">Quầy thu ngân ở DŨNG URAA. Từ đầu tháng 12, đây là chỗ mỗi lượt hàng về được ghi thẳng vào sổ chung.</p>
+
+    <h2>Vì sao "mỗi người một file" không ổn</h2>
+    <p>File riêng không sai. Vấn đề là <strong>khi có hai file, sẽ có hai sự thật</strong>. Người này ghi theo ngày nhận hàng, người kia ghi theo ngày trả tiền. Người này gộp mấy loại rau vào một dòng, người kia tách ra. Ai nghỉ một buổi thì phần ghi chép của buổi đó nằm trong máy của người khác. Đến lúc đối chiếu với nhà cung cấp, mình mất thời gian không phải để tính, mà để <em>hiểu xem file nào đúng</em>.</p>
+    <p>Cuối tháng 11, tôi dựng lại toàn bộ thành một sổ kiểm soát nguyên vật liệu: danh mục mặt hàng, danh mục nhà cung cấp, trang nhập hàng hằng ngày, trang trả tiền, kiểm kê và báo cáo tháng — tất cả nối với nhau. Ban đầu là một file bảng tính trên máy. Chỉ vài ngày sau, ngày 3/12, tôi chuyển nó lên <strong>một trang tính dùng chung trên mạng</strong>, và bỏ hẳn việc ai cũng giữ "bản của mình".</p>
+
+    <figure class="post-figure"><img src="../media/34-uraa-xach-bock.jpg" alt="Chủ quán xách hai bock bia hơi Hà Nội vừa nhập tại DŨNG URAA" loading="lazy" width="1125" height="1500"><figcaption>Bia về theo bock mỗi ngày. Mỗi lượt hàng về là một dòng trong sổ — ghi lúc nhận, không ghi bù.</figcaption></figure>
+
+    <h2>Bốn điều tôi giữ khi chuyển sang sổ dùng chung</h2>
+    <ol>
+      <li><strong>Một sổ duy nhất.</strong> Thu ngân, quản lý và chủ nhà hàng nhìn cùng một cuốn sổ. Không còn chuyện "để em gửi file mới nhất". Ai mở ra cũng thấy cùng một con số.</li>
+      <li><strong>Ghi ngay lúc nhận hàng, không ghi bù cuối ngày.</strong> Cuối ngày thì người mệt, phiếu dễ lạc, trí nhớ dễ sai. Tôi cũng không bắt viết thêm phiếu nhập riêng: trước mắt dùng luôn <strong>phiếu giao hàng của nhà cung cấp</strong> làm chứng từ, ghi vào sổ rồi kẹp lưu.</li>
+      <li><strong>Khoá chỗ dễ sai, mở chỗ cần nhập.</strong> Ô công thức, trang tổng hợp, danh mục thì khoá; ô ngày, mặt hàng, số lượng thì mở. Người nhập không thể vô tình xoá công thức, nhưng cũng không bị vướng khi làm việc của mình.</li>
+      <li><strong>Công nợ nhà cung cấp ghi riêng một trang.</strong> Lúc nhận hàng ghi luôn đã trả hay còn nợ, và không quay lại sửa dòng đó. Khi trả tiền thì ghi sang trang trả tiền. Như vậy sổ tự cho ra còn nợ ai bao nhiêu, và lịch sử không bị sửa đè.</li>
+    </ol>
+
+    <h2>Khoá quá chặt thì người ta lại ghi ra giấy</h2>
+    <p>Đây là bài học tôi nhận ra nhanh nhất. Ngày đầu chuyển lên trang tính, tôi khoá rất kỹ: phần lớn các trang chỉ chủ nhà hàng sửa được, nhân viên chỉ được gõ vào đúng mấy ô nhập liệu. Nghe thì an toàn. Nhưng thực tế ở quầy, có những việc nhỏ cần chỉnh ngay — mà phải chờ chủ thì người làm sẽ tìm đường khác: <strong>ghi tạm ra giấy</strong>, "lát nhập sau". Và thế là sổ chung lại thiếu đúng những dòng quan trọng.</p>
+    <p>Nên chỉ sau một ngày, ngày 4/12, tôi nới lại: <strong>thu ngân và quản lý được sửa hầu hết các trang nhập liệu</strong>, chỉ <strong>vài trang tổng hợp</strong> là chủ nhà hàng giữ quyền sửa. Tôi coi đây là mức tạm thời, chạy một thời gian rồi xem lại. Khoá để bảo vệ con số, không phải để chứng minh mình kiểm soát.</p>
+
+    <blockquote>Một cuốn sổ chỉ có giá trị khi người đứng quầy thấy ghi vào đó dễ hơn ghi ra giấy.</blockquote>
+
+    <figure class="post-figure"><img src="../media/33-uraa-quay-bia.jpg" alt="Quầy bia hơi DŨNG URAA với két và bock bia xếp phía sau" loading="lazy" width="1600" height="1200"><figcaption>Quầy bia và khu để két, bock phía sau. Hàng nhập hằng ngày không nhiều loại, nhưng lặp lại liên tục — nên càng cần ghi đều.</figcaption></figure>
+
+    <h2>File excel quản lý nguyên vật liệu nhà hàng: nên bắt đầu từ đâu?</h2>
+    <p>Nhiều anh chị chủ quán tìm một "file excel quản lý nguyên vật liệu nhà hàng" có sẵn để tải về. Mẫu thì có, nhưng theo trải nghiệm của tôi, cái khó không nằm ở công thức. Nó nằm ở <strong>thói quen ghi</strong> và <strong>người được giao ghi</strong>. Nếu phải bắt đầu lại, tôi sẽ đi theo thứ tự này:</p>
+    <ul>
+      <li><strong>Danh mục trước, công thức sau.</strong> Liệt kê đủ nhà cung cấp và mặt hàng, đặt tên thống nhất một lần. Tên mà mỗi người gọi một kiểu thì không công thức nào cộng đúng.</li>
+      <li><strong>Sửa ở một chỗ, mọi trang tự nhảy theo.</strong> Thêm mặt hàng mới ở danh mục là các trang nhập, kiểm kê, báo cáo tự có — không phải đi sửa từng nơi.</li>
+      <li><strong>Chọn công cụ mà cả quán mở được.</strong> Tôi chỉ dùng những hàm chạy được trên cả Excel, LibreOffice lẫn trang tính trên mạng, để máy nào ở quầy cũng mở ra đúng.</li>
+      <li><strong>Phần mềm bán hàng để bán, sổ nhập hàng để nhập.</strong> Ở quán tôi, hàng nhập không nhập vào phần mềm bán hàng nữa; mỗi công cụ làm đúng một việc thì dễ đối chiếu hơn.</li>
+    </ul>
+    <p>Chuyện quản lý tiền ở quầy tôi đã kể trong bài <a class="inline" href="tien-trong-ngan-keo-vi-sao-quan-bo-rut-tien-giua-ca.html">vì sao quán bỏ việc rút tiền giữa ca</a>, và chuyện đưa quy định vào quán trong bài <a class="inline" href="noi-quy-nha-hang-danh-cho-nhan-vien-3-ngay-truoc-khi-ap-dung.html">nội quy nhà hàng dành cho nhân viên</a>. Sổ nhập hàng là mảnh tiếp theo của cùng một ý: <strong>những gì quan trọng thì phải nằm ở một chỗ mà ai cũng nhìn thấy.</strong></p>
+
+    <h2>Ba câu hỏi cho chủ quán nhỏ</h2>
+    <ol>
+      <li>Nếu hôm nay cần biết <strong>còn nợ nhà cung cấp nào bao nhiêu</strong>, anh chị mất bao lâu để có câu trả lời?</li>
+      <li>Ở quán mình, <strong>hàng về thì ai ghi, ghi lúc nào, ghi vào đâu</strong> — và mọi người có trả lời giống nhau không?</li>
+      <li>Chỗ nào trong sổ đang <strong>khoá chặt đến mức người ta phải ghi ra giấy</strong>?</li>
+    </ol>
+    <p>Sổ mới chạy được gần hai tuần, chắc chắn còn phải sửa. Sau một tháng tôi sẽ quay lại kể chỗ nào giữ được, chỗ nào phải đổi.</p>
+
+    <p class="disclaimer">Bài viết chia sẻ cách tôi đang tổ chức sổ nhập hàng ở quán DŨNG URAA, không phải tư vấn kế toán hay mẫu sổ sách để áp dụng nguyên. Mỗi quán có quy mô, mặt hàng và nghĩa vụ kế toán – thuế khác nhau; khi lập sổ sách chính thức, anh chị nên hỏi người có chuyên môn.</p>
+
+    <div class="hashtags"><span>#KhuatAnhDung</span><span>#DungKA</span><span>#DungURAA</span><span>#ChuQuanNho</span><span>#QuanLyNhaHang</span><span>#QuanLyNguyenVatLieu</span><span>#BiaHoiNhaTrang</span></div>
+
+    <p><strong>"Rồi, ngày mới tốt lành nhé."</strong></p>
+    <p class="philosophy">Sống tử tế · Kiếm tiền hạnh phúc · Cho đi giá trị</p>
+
+    <div class="cta-box">
+      <h3>Cũng đang sắp xếp sổ sách cho quán nhỏ?</h3>
+      <p>Tôi vẫn đang chạy thử và sửa từng tuần. Nếu anh chị muốn trao đổi cách tổ chức sổ nhập hàng, công nợ nhà cung cấp cho quán ăn, quán bia — hoặc ghé DŨNG URAA làm cốc bia hơi Hà Nội — nhắn "SỔ NHẬP HÀNG" qua Zalo.</p>
+      <a class="btn" href="https://zalo.me/84869668638" target="_blank" rel="noopener">Nhắn Zalo — 0869 668 638</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="container">
+    <a href="../">Trang chủ</a><a href="./">Bài viết</a><a href="https://www.facebook.com/dungka" target="_blank" rel="noopener">Facebook</a><a href="https://youtube.com/@khuatanhdung" target="_blank" rel="noopener">YouTube</a>
+    <div style="margin-top:10px;">khuatanhdung.com — Sống tử tế · Kiếm tiền hạnh phúc · Cho đi giá trị</div>
+  </div>
+</footer>
+
+</body>
+</html>
